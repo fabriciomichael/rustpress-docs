@@ -1,4 +1,3 @@
-
 name: Deploy RustPress Documentation
 
 on:
@@ -42,6 +41,7 @@ jobs:
           cp index.html site/index.html
           cp -r assets site/assets
           cp robots.txt site/robots.txt
+          cp googleb461de2512ab94e2.html site/googleb461de2512ab94e2.html
 
           python scripts/generate_sitemap.py \
             --site-dir site \
