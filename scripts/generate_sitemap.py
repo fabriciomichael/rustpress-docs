@@ -14,7 +14,11 @@ def generate_sitemap(site_dir: Path, base_url: str) -> None:
     base_url = base_url.rstrip("/")
     urlset = ET.Element(f"{{{SITEMAP_NAMESPACE}}}urlset")
 
-    excluded_files = {"404.html", "print.html"}
+    excluded_files = {
+        "404.html",
+        "print.html",
+        "googleb461de2512ab94e2.html",
+    }
 
     html_files = sorted(
         path
