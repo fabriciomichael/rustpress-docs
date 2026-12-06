@@ -1,0 +1,11 @@
+
+# mdBook generated output
+docs/pt/book/
+docs/en/book/
+
+# Rust build artifacts
+target/
+
+# Operating system files
+Thumbs.db
+.DS_Store
