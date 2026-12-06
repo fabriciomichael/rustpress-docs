@@ -1,6 +1,7 @@
 [book]
 title = "RustPress — Documentação"
 authors = ["Fabrício Michael"]
+description = "Documentação oficial do ecossistema RustPress. Aprende a instalar, configurar e utilizar o RustPress Web e o RustPress CLI."
 language = "pt"
 src = "src"
 
@@ -10,5 +11,6 @@ build-dir = "book"
 [output.html]
 default-theme = "navy"
 preferred-dark-theme = "navy"
+site-url = "/rustpress-docs/pt/"
 git-repository-url = "https://github.com/fabriciomichael/rustpress-docs"
 edit-url-template = "https://github.com/fabriciomichael/rustpress-docs/edit/main/docs/pt/src/{path}"
