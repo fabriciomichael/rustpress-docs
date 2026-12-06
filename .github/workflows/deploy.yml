@@ -1,3 +1,4 @@
+
 name: Deploy RustPress Documentation
 
 on:
@@ -26,6 +27,11 @@ jobs:
         with:
           mdbook-version: latest
 
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
       - name: Build documentation
         run: |
           mkdir -p site
@@ -36,7 +42,10 @@ jobs:
           cp index.html site/index.html
           cp -r assets site/assets
           cp robots.txt site/robots.txt
-          cp sitemap.xml site/sitemap.xml
+
+          python scripts/generate_sitemap.py \
+            --site-dir site \
+            --base-url https://fabriciomichael.github.io/rustpress-docs
 
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v3
